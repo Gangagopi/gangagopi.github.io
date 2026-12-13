@@ -3,7 +3,7 @@ import type { ProjectItem } from './types';
 export const PROJECTS: ProjectItem[] = [
   {
     id: 'pocket-mart',
-    title: 'Pocket Marto',
+    title: 'Pocket Mart',
     context: 'Kudumbashree Mission, Government of Kerala',
     role: 'Software Engineer – Full Stack Developer (MEAN Stack & React Native)',
     summary:
