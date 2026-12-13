@@ -9,6 +9,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Government-backed cross-platform e-commerce super app built for Kudumbashree Mission with mobile commerce and administrative operations.',
     artwork: 'pocket-mart',
+    liveUrl: 'https://play.google.com/store/apps/details?id=org.pocketmart.twa',
     stack: [
       { name: 'React Native', iconKey: 'reactNative' },
       { name: 'Node.js', iconKey: 'nodejs' },
@@ -57,6 +58,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Geo-search local marketplace connecting home-based businesses, small farmers, and skilled workers with nearby customers.',
     artwork: 'near2me',
+    liveUrl: 'https://play.google.com/store/apps/details?id=app.near2me.twa',
     stack: [
       { name: 'Angular', iconKey: 'angular' },
       { name: 'Node.js', iconKey: 'nodejs' },
@@ -79,6 +81,7 @@ export const PROJECTS: ProjectItem[] = [
     summary:
       'Location-filtered real estate listing application for buying, selling, renting, and leasing properties.',
     artwork: 'nearby-estate',
+    liveUrl: 'https://play.google.com/store/apps/details?id=space.nearestate.twa',
     stack: [
       { name: 'React Native', iconKey: 'reactNative' },
       { name: 'Node.js', iconKey: 'nodejs' },
