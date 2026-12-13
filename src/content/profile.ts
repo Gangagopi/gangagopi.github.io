@@ -15,7 +15,7 @@ export const PROFILE: ProfileContent = {
   location: 'United Arab Emirates (UAE)',
   availability: 'Immediate Joiner · Full-Time & Freelance',
   nationality: 'Indian',
-  // visaStatus: 'Visit Visa',
+  visaStatus: 'Visit Visa',
   portraitSrc: portraitImg,
   portraitAlt: 'Portrait of Ganga Gopi',
   localResumePath: 'resume.pdf',
