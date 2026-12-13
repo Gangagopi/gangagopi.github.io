@@ -1,3 +1,4 @@
+import portraitImg from '../assets/portrait.webp';
 import type { ProfileContent } from './types';
 
 /**
@@ -15,7 +16,8 @@ export const PROFILE: ProfileContent = {
   availability: 'Immediate Joiner · Full-Time & Freelance',
   nationality: 'Indian',
   visaStatus: 'Visit Visa',
-  portraitAlt: 'Geometric monogram frame representing Ganga Gopi',
+  portraitSrc: portraitImg,
+  portraitAlt: 'Portrait of Ganga Gopi',
   localResumePath: 'resume.pdf',
   aboutParagraphs: [
     'I am a Full Stack Developer specializing in MEAN, MERN, and React Native application development. Over two years at Amigosia Private Ltd, I built and shipped cross-platform mobile apps, Angular admin dashboards, and Node.js/Express.js RESTful APIs backed by MongoDB and AWS S3.',

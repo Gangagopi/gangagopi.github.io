@@ -103,6 +103,7 @@ export function HeroSection() {
                     className={styles.portraitImg}
                     width={360}
                     height={360}
+                    fetchPriority="high"
                     decoding="async"
                   />
                 ) : (
